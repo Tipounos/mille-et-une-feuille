@@ -756,3 +756,277 @@ input:focus-visible {
   .devis { padding: var(--space-sm); }
   .devis__submit { align-self: stretch; }
 }
+
+.reviews {
+  background: var(--color-cream-dark);
+}
+
+.reviews__summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.reviews__score {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-gold-light);
+}
+
+.reviews__summary-details {
+  text-align: start;
+}
+
+.reviews__summary-stars {
+  color: var(--color-gold);
+  letter-spacing: 0.15em;
+  font-size: 1.1rem;
+}
+
+.reviews__summary-text {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-top: 0.2em;
+}
+
+.reviews__grid {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+  padding-bottom: var(--space-md);
+}
+
+.reviews__grid::-webkit-scrollbar {
+  display: none;
+}
+
+.review-card {
+  flex: 0 1 85%;
+  max-width: 600px;
+  min-width: 280px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  box-shadow: var(--shadow-soft);
+}
+
+.review-card__top {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.review-card__header {
+  display: flex;
+  align-items: start;
+  justify-content: left;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-sm);
+  flex-direction: column;
+}
+
+.review-card__avatar {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    var(--color-gold),
+    var(--color-gold-dark)
+  );
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.review-card__identity {
+  display: flex;
+  flex-direction: row;
+  gap: var(--space-sm);
+}
+
+.review-card__author {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-gold-light);
+  margin-bottom: 0.15em;
+}
+
+.review-card__stars {
+  color: var(--color-gold);
+  letter-spacing: 0.15em;
+  font-size: 1.4rem;
+}
+
+.review-card__text {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.review-card__date {
+  text-align: left;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.reviews__google-icon svg {
+  width: 1.8rem;
+  height: 1.8rem;
+}
+
+.reviews__arrow {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-fast);
+}
+
+.reviews__arrow:hover {
+  background: var(--color-gold-light);
+}
+
+.reviews__dots {
+  display: flex;
+  gap: 0.5em;
+}
+
+.reviews__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition:
+    background var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.reviews__dot.is-active {
+  background: var(--color-gold);
+  transform: scale(1.3);
+}
+
+/* ==========================================================================
+   INSTAGRAM / VIDÉOS — SOMBRE
+   ========================================================================== */
+
+.instagram {
+  background: var(--color-ink);
+  text-align: center;
+}
+
+.instagram__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.ig-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+
+.ig-card__media {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: linear-gradient(145deg, var(--color-ink), var(--color-ink-light));
+  box-shadow: var(--shadow-soft);
+}
+
+.ig-card__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ig-card__play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(250, 246, 238, 0.9);
+  color: var(--color-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.ig-card__play svg {
+  width: 22px;
+  height: 22px;
+  margin-inline-start: 3px;
+}
+
+.ig-card__play:hover {
+  transform: scale(1.08);
+  background: var(--color-gold);
+}
+
+.ig-card__media.is-playing .ig-card__play {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ig-card__reel-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3em;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-cream-dark);
+  transition:
+    color var(--transition-fast),
+    gap var(--transition-fast);
+}
+
+.ig-card__reel-link:hover {
+  gap: 0.5em;
+  color: var(--color-white);
+}
+
+.ig-card__reel-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+.instagram__btn {
+  display: flex;
+  width: fit-content;
+  margin: var(--space-lg) auto 0;
+}
+
+@media (max-width: 1024px) {
+  .instagram__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
