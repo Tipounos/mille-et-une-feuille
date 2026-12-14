@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mille et une feuilles — Décoration végétale en Martinique</title>
+    <meta
+      name="description"
+      content="Mille et une feuilles : décoratrice végétale en Martinique. Arches, photocalls, scènes et ateliers fleuris pour vos événements privés et professionnels. Local, coloré, écoresponsable."
+    />
+    <meta name="theme-color" content="#ffb89a" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header" id="site-header">
+      <div class="header__inner">
+        <a href="index.html" class="logo" aria-label="Mille et une feuilles, retour à l'accueil">
+          <img src="assets/images/logo.webp" alt="Mille et une feuilles" />
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+          <ul class="main-nav__list">
+            <li><a href="#accueil" class="main-nav__link">Accueil</a></li>
+            <li><a href="#prestations" class="main-nav__link">Prestations</a></li>
+            <li><a href="#approche" class="main-nav__link">Qui sommes-nous</a></li>
+            <li><a href="#galerie" class="main-nav__link">Réalisations</a></li>
+            <li><a href="#contact" class="main-nav__link">Contact</a></li>
+            <li class="main-nav__cta-item">
+              <a href="devis.html" class="btn btn--gold btn--small">Demander un devis</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="devis.html" class="btn btn--gold btn--small header__cta">Demander un devis</a>
+          <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+            <span class="burger__bar"></span>
+            <span class="burger__bar"></span>
+            <span class="burger__bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="accueil">
+        <img
+          class="hero__image"
+          src="assets/images/hero.webp"
+          alt="Décoration végétale colorée pour un événement en Martinique"
+          onerror="this.style.display = 'none'"
+        />
+        <div class="hero__overlay" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--on-dark">Mille et une feuilles — Décoration végétale</p>
+          <h1 class="hero__title">
+            Nous fleurissons tous vos <br />
+            <span class="hero__typewriter" id="heroTypewriter" aria-live="polite"></span>
+          </h1>
+          <a href="#prestations" class="btn btn--gold hero__btn">Découvrir nos prestations</a>
+          <a href="devis.html" class="btn btn--outline hero__btn">Demander un devis</a>
+        </div>
+      </section>
+
+      <!-- ============ PRESTATIONS ============ -->
+      <section class="section collections" id="prestations">
+        <div class="container">
+          <p class="eyebrow">Nos prestations</p>
+          <h2 class="section__title section__title--on-dark">Du végétal pour chaque événement</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+
+          <div class="carousel">
+            <button class="carousel__arrow carousel__arrow--left" id="carouselPrev" aria-label="Prestation précédente">
+              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></svg>
+            </button>
+            <button class="carousel__arrow carousel__arrow--right" id="carouselNext" aria-label="Prestation suivante">
+              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" /></svg>
+            </button>
+
+            <div class="carousel__track" id="prestations-track">
+              <!-- ⚠️ Photos : dépose-les dans assets/images/ (mêmes noms), sinon un fond coloré s'affiche -->
+              <article class="card">
+                <div class="card__image">
+                  <img src="assets/images/prestation-arche.webp" alt="Arche végétale et florale" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" />
+                </div>
+                <div class="card__body">
+                  <h3 class="card__title">Arches végétales</h3>
+                  <p class="card__price">Sur devis</p>
+                  <p class="card__text">Arches de feuillages et de fleurs locales pour sublimer une cérémonie, une entrée ou un coin photo.</p>
+                  <a href="devis.html?prestation=arche" class="card__link">Demander un devis
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__image">
+                  <img src="assets/images/prestation-photocall.webp" alt="Photocall végétal coloré" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" />
+                </div>
+                <div class="card__body">
+                  <h3 class="card__title">Photocall végétal</h3>
+                  <p class="card__price">Sur devis</p>
+                  <p class="card__text">Un mur de verdure et de couleurs pour des photos qui sortent de l'ordinaire, à personnaliser selon votre thème.</p>
+                  <a href="devis.html?prestation=photocall" class="card__link">Demander un devis
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__image">
+                  <img src="assets/images/prestation-scene.webp" alt="Décoration de scène végétale" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" />
+                </div>
+                <div class="card__body">
+                  <h3 class="card__title">Décor de scène</h3>
+                  <p class="card__price">Sur devis</p>
+                  <p class="card__text">Habillage végétal de scènes, de tables d'honneur et de lieux de réception, pour vos événements pro comme privés.</p>
+                  <a href="devis.html?prestation=scene" class="card__link">Demander un devis
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__image">
+                  <img src="assets/images/prestation-atelier.webp" alt="Atelier fleuri" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" />
+                </div>
+                <div class="card__body">
+                  <h3 class="card__title">Ateliers fleuris</h3>
+                  <p class="card__price">Sur devis</p>
+                  <p class="card__text">Des ateliers de composition florale ludiques pour vous, vos amis ou vos équipes : on repart avec sa création.</p>
+                  <a href="devis.html?prestation=atelier" class="card__link">Demander un devis
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="card">
+                <div class="card__image">
+                  <img src="assets/images/prestation-evenement.webp" alt="Décoration d'événement" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" />
+                </div>
+                <div class="card__body">
+                  <h3 class="card__title">Décoration d'événement</h3>
+                  <p class="card__price">Sur devis</p>
+                  <p class="card__text">Mariage, anniversaire, baptême, soirée d'entreprise : une décoration sur mesure, locale et colorée.</p>
+                  <a href="devis.html?prestation=evenement" class="card__link">Demander un devis
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="presta-note">Chaque projet est unique : devis personnalisé sur demande.</p>
+        </div>
+      </section>
+
+      <!-- ============ QUI SOMMES-NOUS ============ -->
+      <section class="section approach" id="approche">
+        <div class="container approach__inner">
+          <div class="approach__media">
+            <img
+              src="assets/images/approche.webp"
+              alt="Manon, décoratrice végétale, en train de composer une décoration"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('is-placeholder')"
+            />
+          </div>
+          <div class="approach__content">
+            <p class="eyebrow">Notre univers</p>
+            <h2 class="section__title section__title--left">Le végétal, version locale et colorée</h2>
+            <p class="approach__text">
+              Je suis Manon, décoratrice végétale en Martinique. Je fleuris vos
+              plus beaux événements, professionnels comme privés, avec des
+              végétaux d'ici, des couleurs franches et une vraie attention à
+              l'environnement. Chaque décoration est pensée avec vous, pour
+              qu'elle vous ressemble.
+            </p>
+
+            <p class="approach__signature">— Manon, Mille et une feuilles</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALERIE ============ -->
+      <section class="section gallery" id="galerie">
+        <div class="container">
+          <p class="eyebrow">En images</p>
+          <h2 class="section__title">Nos réalisations</h2>
+          <div class="divider" aria-hidden="true"><span></span></div>
+
+          <div class="gallery__slider" id="gallery-slider">
+            <div class="gallery__track" id="gallery-track">
+              <div class="gallery__slide"><img src="assets/images/gallery-1.webp" alt="Réalisation Mille et une feuilles 1" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" /></div>
+              <div class="gallery__slide"><img src="assets/images/gallery-2.webp" alt="Réalisation Mille et une feuilles 2" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" /></div>
+              <div class="gallery__slide"><img src="assets/images/gallery-3.webp" alt="Réalisation Mille et une feuilles 3" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" /></div>
+              <div class="gallery__slide"><img src="assets/images/gallery-4.webp" alt="Réalisation Mille et une feuilles 4" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" /></div>
+              <div class="gallery__slide"><img src="assets/images/gallery-5.webp" alt="Réalisation Mille et une feuilles 5" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" /></div>
+              <div class="gallery__slide"><img src="assets/images/gallery-6.webp" alt="Réalisation Mille et une feuilles 6" loading="lazy" onerror="this.parentElement.classList.add('is-placeholder')" /></div>
+            </div>
+            <button type="button" class="gallery__arrow gallery__arrow--prev" id="gallery-prev" aria-label="Image précédente">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6" /></svg>
+            </button>
+            <button type="button" class="gallery__arrow gallery__arrow--next" id="gallery-next" aria-label="Image suivante">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+            </button>
+          </div>
+
+          <div class="gallery__cta">
+            <a href="https://www.instagram.com/mille_et_une__feuilles" target="_blank" rel="noopener noreferrer" class="btn btn--gold">Voir plus sur Instagram</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ AVIS CLIENTS ============
+           ⚠️ Section volontairement absente : ajoute-la avec de VRAIS avis Google
+           (mêmes noms, dates et textes que sur la fiche Maps), sinon c'est trompeur.
+           Tu peux réutiliser le bloc .reviews de ton template. -->
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="container contact__inner">
+          <p class="eyebrow eyebrow--on-dark">Contact</p>
+          <h2 class="section__title section__title--on-dark">Parlons de votre événement</h2>
+          <p class="contact__text">
+            Un projet de décoration ou d'atelier en Martinique ? Écrivez-nous sur
+            Instagram ou demandez votre devis, nous vous réponderons avec plaisir.
+          </p>
+
+          <a href="devis.html" class="btn btn--gold">Demander un devis</a>
+
+          <ul class="contact__infos">
+            <!-- ⚠️ À COMPLÉTER : téléphone et email réels -->
+            <li><a href="tel:+33644174073">06 44 17 40 73</a></li>
+            <!-- <li><a href="mailto:contact@exemple.fr">contact@exemple.fr</a></li> -->
+            <li><a href="https://www.instagram.com/mille_et_une__feuilles" target="_blank" rel="noopener noreferrer">@mille_et_une__feuilles</a></li>
+            <li><span>Martinique</span></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="logo__main">Mille et une feuilles</span>
+          <span class="logo__sub">Décoration végétale &amp; locale</span>
+        </div>
+        <p class="site-footer__tagline">
+          Décoration végétale pour événements privés et professionnels en
+          Martinique. Local, coloré, écoresponsable.
+        </p>
+        <div class="site-footer__socials">
+          <a href="https://www.instagram.com/mille_et_une__feuilles" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+        <nav class="site-footer__legal" aria-label="Informations légales">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="politique-confidentialite.html">Politique de confidentialité</a>
+        </nav>
+        <p class="site-footer__copy">
+          © <span id="current-year">2026</span> Mille et une feuilles. Tous droits réservés.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ============ BOUTON INSTAGRAM FLOTTANT ============ -->
+    <a
+      href="https://www.instagram.com/mille_et_une__feuilles"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="social-float"
+      aria-label="Suivre Mille et une feuilles sur Instagram"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+      </svg>
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
